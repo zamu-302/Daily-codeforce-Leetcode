@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1553-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1553-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1694-make-sum-divisible-by-p](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1694-make-sum-divisible-by-p) |
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1762-furthest-building-you-can-reach](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1762-furthest-building-you-can-reach) |
 | [1792-find-the-most-competitive-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1792-find-the-most-competitive-subsequence) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1553-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1553-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1694-make-sum-divisible-by-p](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1694-make-sum-divisible-by-p) |
 | [1715-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1715-split-a-string-into-the-max-number-of-unique-substrings) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [2005-check-if-all-the-integers-in-a-range-are-covered](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2005-check-if-all-the-integers-in-a-range-are-covered) |
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
 | [2055-describe-the-painting](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2055-describe-the-painting) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0943-sum-of-subarray-minimums](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0943-sum-of-subarray-minimums) |
 | [1381-maximum-score-words-formed-by-letters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1381-maximum-score-words-formed-by-letters) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
 ## Stack
 |  |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1435-xor-queries-of-a-subarray](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1435-xor-queries-of-a-subarray) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1553-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1553-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
 | [1860-find-kth-largest-xor-coordinate-value](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1860-find-kth-largest-xor-coordinate-value) |
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
@@ -374,6 +378,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [1160-letter-tile-possibilities](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1160-letter-tile-possibilities) |
 | [1381-maximum-score-words-formed-by-letters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1381-maximum-score-words-formed-by-letters) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1983-maximum-population-year](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1983-maximum-population-year) |
 ## Backtracking
 |  |
@@ -386,6 +391,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1331-path-with-maximum-gold](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1331-path-with-maximum-gold) |
 | [1381-maximum-score-words-formed-by-letters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1381-maximum-score-words-formed-by-letters) |
 | [1715-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1715-split-a-string-into-the-max-number-of-unique-substrings) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
 | [2482-maximum-rows-covered-by-columns](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2482-maximum-rows-covered-by-columns) |
 | [2802-find-the-punishment-number-of-an-integer](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2802-find-the-punishment-number-of-an-integer) |
@@ -495,5 +501,6 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [1381-maximum-score-words-formed-by-letters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1381-maximum-score-words-formed-by-letters) |
+| [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
 <!---LeetCode Topics End-->
