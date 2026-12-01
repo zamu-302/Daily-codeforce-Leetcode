@@ -6,7 +6,9 @@ public:
         if(curr_idx==candidates.size()){
             return curr_sum==0;
         }
-
+        if(abs(curr_sum)>9*(candidates[curr_idx].first)*(candidates.size()-curr_idx)){
+            return false;
+        }
         for(int i=0;i<10;i++){
             if(digits[i]!=' ') continue;
             if(i==0 && non_zero.contains(candidates[curr_idx].second)) continue;
