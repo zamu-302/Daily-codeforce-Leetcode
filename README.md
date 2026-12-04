@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
+| [4264-first-matching-character-from-both-ends](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
+| [4264-first-matching-character-from-both-ends](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
