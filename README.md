@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0794-swim-in-rising-water](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0794-swim-in-rising-water) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
+| [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
 ## Doubly-Linked List
 |  |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0789-kth-largest-element-in-a-stream](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
+| [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0789-kth-largest-element-in-a-stream](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
+| [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 ## Data Stream
 |  |
 | ------- |
@@ -547,4 +550,5 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
+| [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 <!---LeetCode Topics End-->
