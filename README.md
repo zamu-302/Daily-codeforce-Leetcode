@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1894-merge-strings-alternately](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1894-merge-strings-alternately) |
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
 | [2165-plates-between-candles](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2165-plates-between-candles) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
 ## Doubly-Linked List
 |  |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Search Tree
 |  |
@@ -486,6 +489,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
 ## Data Stream
 |  |
@@ -553,10 +557,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
+| [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 ## DP on Trees
 |  |
 | ------- |
