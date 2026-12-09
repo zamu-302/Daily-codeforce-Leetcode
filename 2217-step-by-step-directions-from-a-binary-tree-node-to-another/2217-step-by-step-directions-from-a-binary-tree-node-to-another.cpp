@@ -12,10 +12,10 @@
 class Solution {
 public:
     TreeNode* start;
-    TreeNode* target;
+    int target;
     std::string ans;
     std::unordered_map<int,TreeNode*> seen;
-    void dfs(TreeNode* root ,TreeNode* par, std::unordered_map<int,TreeNode*>& seen,int startValue,int destValue){
+    void dfs(TreeNode* root ,TreeNode* par, std::unordered_map<int,TreeNode*>& seen,int startValue){
         if(!root){
             return;
         }
@@ -23,16 +23,14 @@ public:
         if(root->val==startValue){
             start=root;
         }
-        else if(root->val==destValue){
-            target=root;
-        }
+        
 
         seen[root->val]=par;
-        dfs(root->left,root,seen,startValue,destValue);
-        dfs(root->right,root,seen,startValue,destValue);
+        dfs(root->left,root,seen,startValue);
+        dfs(root->right,root,seen,startValue);
     }
     bool dfs2(TreeNode* curr, std::string& str,TreeNode* prev){
-        if(curr==target){
+        if(curr->val==target){
             return true ;
         }
         if(curr->left&& curr!=prev){
@@ -57,7 +55,8 @@ public:
    
     string getDirections(TreeNode* root, int startValue, int destValue) {
         
-        dfs(root,nullptr,seen,startValue,destValue);
+        dfs(root,nullptr,seen,startValue);
+        target=destValue;
         std::string curr="";
         dfs2(start,curr,nullptr);
         return curr;            
