@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2482-maximum-rows-covered-by-columns](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2482-maximum-rows-covered-by-columns) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+| [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 | [2549-next-greater-element-iv](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2549-next-greater-element-iv) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
@@ -461,6 +462,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
+| [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -477,6 +479,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
+| [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
+| [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 ## Data Stream
 |  |
 | ------- |
@@ -512,6 +516,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
+| [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
