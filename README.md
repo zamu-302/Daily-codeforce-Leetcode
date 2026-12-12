@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2844-sum-of-squares-of-special-elements](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2844-sum-of-squares-of-special-elements) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
 | [3034-points-that-intersect-with-cars](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3034-points-that-intersect-with-cars) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4299-concatenate-array-with-reverse](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4299-concatenate-array-with-reverse) |
 ## Prefix Sum
 |  |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2636-maximum-subsequence-score](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2636-maximum-subsequence-score) |
 | [2718-minimum-operations-to-make-all-array-elements-equal](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2718-minimum-operations-to-make-all-array-elements-equal) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2636-maximum-subsequence-score](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2636-maximum-subsequence-score) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1553-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1553-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1906-maximize-score-after-n-operations](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1906-maximize-score-after-n-operations) |
 | [2802-find-the-punishment-number-of-an-integer](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2802-find-the-punishment-number-of-an-integer) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
