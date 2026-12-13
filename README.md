@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1715-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1715-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1894-merge-strings-alternately](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1894-merge-strings-alternately) |
+| [1954-replace-all-digits-with-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
 | [2165-plates-between-candles](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2165-plates-between-candles) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
