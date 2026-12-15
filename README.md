@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2482-maximum-rows-covered-by-columns](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2482-maximum-rows-covered-by-columns) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+| [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
 | [2549-next-greater-element-iv](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2549-next-greater-element-iv) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
 | [2055-describe-the-painting](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2055-describe-the-painting) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
+| [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
 | [2721-sum-of-distances](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2721-sum-of-distances) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
+| [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
 | [4264-first-matching-character-from-both-ends](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 | [4346-subsequence-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4346-subsequence-after-one-replacement) |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2055-describe-the-painting](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2055-describe-the-painting) |
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+| [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2549-next-greater-element-iv](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2549-next-greater-element-iv) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
 | [2636-maximum-subsequence-score](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2636-maximum-subsequence-score) |
@@ -394,6 +398,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
+| [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2549-next-greater-element-iv](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2549-next-greater-element-iv) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
