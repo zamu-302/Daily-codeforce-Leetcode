@@ -23,9 +23,9 @@ public:
     vector<vector<int>> verticalTraversal(TreeNode* root) {
         dfs(root,0,0);
         std::vector<std::vector<int>>ans;
-        for(const auto[col,row]:seen){
+        for(const auto&[col,row]:seen){
             std::vector<int> colVals;
-            for(const auto[row,vals]:row){
+            for(const auto&[row,vals]:row){
                 colVals.insert(colVals.end(), vals.begin(), vals.end());
             }
             ans.push_back(std::move(colVals));
