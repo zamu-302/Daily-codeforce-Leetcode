@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2005-check-if-all-the-integers-in-a-range-are-covered](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2005-check-if-all-the-integers-in-a-range-are-covered) |
 | [2012-process-tasks-using-servers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2012-process-tasks-using-servers) |
 | [2055-describe-the-painting](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2055-describe-the-painting) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2165-plates-between-candles](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2165-plates-between-candles) |
 | [2342-minimum-average-difference](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2342-minimum-average-difference) |
 | [2368-sum-of-total-strength-of-wizards](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2368-sum-of-total-strength-of-wizards) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0567-permutation-in-string](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0567-permutation-in-string) |
 | [1028-interval-list-intersections](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1028-interval-list-intersections) |
 | [1894-merge-strings-alternately](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1894-merge-strings-alternately) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1894-merge-strings-alternately](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1894-merge-strings-alternately) |
 | [1954-replace-all-digits-with-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2044-number-of-wonderful-substrings](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2044-number-of-wonderful-substrings) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2165-plates-between-candles](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2165-plates-between-candles) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
