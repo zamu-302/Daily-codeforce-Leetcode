@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2721-sum-of-distances](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2721-sum-of-distances) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
 | [3034-points-that-intersect-with-cars](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3034-points-that-intersect-with-cars) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2422-query-kth-smallest-trimmed-number](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2422-query-kth-smallest-trimmed-number) |
 | [2543-most-popular-video-creator](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2543-most-popular-video-creator) |
 | [2603-reward-top-k-students](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2603-reward-top-k-students) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4264-first-matching-character-from-both-ends](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4264-first-matching-character-from-both-ends) |
 | [4346-subsequence-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4346-subsequence-after-one-replacement) |
 ## Binary Search
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2636-maximum-subsequence-score](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2636-maximum-subsequence-score) |
 | [2718-minimum-operations-to-make-all-array-elements-equal](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2718-minimum-operations-to-make-all-array-elements-equal) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2636-maximum-subsequence-score](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2636-maximum-subsequence-score) |
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -428,6 +432,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1381-maximum-score-words-formed-by-letters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1381-maximum-score-words-formed-by-letters) |
 | [1758-distribute-repeating-integers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1758-distribute-repeating-integers) |
 | [1983-maximum-population-year](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1983-maximum-population-year) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -624,11 +629,11 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1475-maximum-sum-bst-in-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
-## BellmanÃ¢ÂÂFord Algorithm
+## BellmanÃÂ¢ÃÂÃÂFord Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
-## FloydÃ¢ÂÂWarshall Algorithm
+## FloydÃÂ¢ÃÂÃÂWarshall Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
