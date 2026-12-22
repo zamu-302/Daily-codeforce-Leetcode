@@ -494,6 +494,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1008-binary-tree-cameras](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1008-binary-tree-cameras) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
+| [1300-critical-connections-in-a-network](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1300-critical-connections-in-a-network) |
 | [1465-maximum-product-of-splitted-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1465-maximum-product-of-splitted-binary-tree) |
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1475-maximum-sum-bst-in-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1475-maximum-sum-bst-in-binary-tree) |
@@ -586,6 +587,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
+| [1300-critical-connections-in-a-network](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1300-critical-connections-in-a-network) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 ## Shortest Path
 |  |
@@ -629,12 +631,20 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1475-maximum-sum-bst-in-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
-## BellmanÃÂ¢ÃÂÃÂFord Algorithm
+## BellmanÃÂÃÂ¢ÃÂÃÂÃÂÃÂFord Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
-## FloydÃÂ¢ÃÂÃÂWarshall Algorithm
+## FloydÃÂÃÂ¢ÃÂÃÂÃÂÃÂWarshall Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
+## Biconnected Component
+|  |
+| ------- |
+| [1300-critical-connections-in-a-network](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1300-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1300-critical-connections-in-a-network](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1300-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
