@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1792-find-the-most-competitive-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1792-find-the-most-competitive-subsequence) |
 | [1825-find-minimum-time-to-finish-all-jobs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1825-find-minimum-time-to-finish-all-jobs) |
 | [1860-find-kth-largest-xor-coordinate-value](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1860-find-kth-largest-xor-coordinate-value) |
+| [1876-map-of-highest-peak](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1876-map-of-highest-peak) |
 | [1906-maximize-score-after-n-operations](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1906-maximize-score-after-n-operations) |
 | [1917-maximum-average-pass-ratio](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1917-maximum-average-pass-ratio) |
 | [1962-single-threaded-cpu](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1962-single-threaded-cpu) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1331-path-with-maximum-gold](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1331-path-with-maximum-gold) |
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
 | [1860-find-kth-largest-xor-coordinate-value](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1860-find-kth-largest-xor-coordinate-value) |
+| [1876-map-of-highest-peak](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1876-map-of-highest-peak) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2482-maximum-rows-covered-by-columns](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2482-maximum-rows-covered-by-columns) |
 ## Union-Find
@@ -566,6 +568,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1171-shortest-path-in-binary-matrix](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1171-shortest-path-in-binary-matrix) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1753-path-with-minimum-effort](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1753-path-with-minimum-effort) |
+| [1876-map-of-highest-peak](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1876-map-of-highest-peak) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
 | [2461-amount-of-time-for-binary-tree-to-be-infected](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2461-amount-of-time-for-binary-tree-to-be-infected) |
 | [2545-height-of-binary-tree-after-subtree-removal-queries](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2545-height-of-binary-tree-after-subtree-removal-queries) |
@@ -631,11 +634,11 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1475-maximum-sum-bst-in-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
-## BellmanÃÂÃÂ¢ÃÂÃÂÃÂÃÂFord Algorithm
+## BellmanÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂFord Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
-## FloydÃÂÃÂ¢ÃÂÃÂÃÂÃÂWarshall Algorithm
+## FloydÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂWarshall Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
