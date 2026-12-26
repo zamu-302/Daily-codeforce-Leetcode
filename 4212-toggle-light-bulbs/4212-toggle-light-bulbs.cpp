@@ -1,15 +1,15 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        std::map<int,int> seen;
+        std::vector<bool> seen(100,false);
         for(const auto& bulb:bulbs){
-            seen[bulb]++;
+            seen[bulb-1]=(seen[bulb-1]^true);
         }
         std::vector<int> ans;
         ans.reserve(bulbs.size());
-        for(const auto&[key,val]:seen){
-            if(val%2==1){
-                ans.push_back(key);
+        for(int i=0;i<100;i++){
+            if(seen[i]){
+                ans.push_back(i+1);
             }
 
         }
