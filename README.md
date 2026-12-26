@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
 | [3034-points-that-intersect-with-cars](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3034-points-that-intersect-with-cars) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4299-concatenate-array-with-reverse](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4299-concatenate-array-with-reverse) |
 ## Prefix Sum
 |  |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
 | [3034-points-that-intersect-with-cars](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3034-points-that-intersect-with-cars) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4212-toggle-light-bulbs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2894-maximum-elegance-of-a-k-length-subsequence](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2894-maximum-elegance-of-a-k-length-subsequence) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2553-total-cost-to-hire-k-workers](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/2553-total-cost-to-hire-k-workers) |
+| [4212-toggle-light-bulbs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4299-concatenate-array-with-reverse](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/4299-concatenate-array-with-reverse) |
 ## Sweep Line
 |  |
@@ -637,11 +641,11 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1474-longest-zigzag-path-in-a-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1474-longest-zigzag-path-in-a-binary-tree) |
 | [1475-maximum-sum-bst-in-binary-tree](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1475-maximum-sum-bst-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/1653-number-of-good-leaf-nodes-pairs) |
-## BellmanÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂFord Algorithm
+## BellmanÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂFord Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
-## FloydÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂWarshall Algorithm
+## FloydÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂWarshall Algorithm
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/zamu-302/Daily-codeforce-Leetcode/tree/master/0399-evaluate-division) |
