@@ -1,19 +1,9 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int,int> count;
-        for(const auto& edge: edges){
-            count[edge[0]]++;
-            count[edge[1]]++;
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
-        int ans;
-        int num=0;
-        for(auto &[key,value]:count){
-            if(value>num){
-                num=value;
-                ans=key;
-            }
-        }
-        return ans;
+        return edges[0][1];
     }
 };
